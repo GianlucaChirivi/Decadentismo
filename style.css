@@ -1,0 +1,546 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #161513;
+  color: #ebe6dc;
+  margin: 0;
+  padding: 2rem 1rem;
+  font-family: Arial, sans-serif;
+}
+
+#crisi,
+#poetica,
+#temi,
+#autori,
+#correnti,
+#confronto {
+  scroll-margin-top: 90px;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: Georgia, serif;
+  color: #f5f1e8;
+}
+
+/* NAVBAR */
+.navbar-storica {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #161513;
+  border-bottom: 1px solid #33302b;
+  margin: -2rem -1rem 2rem -1rem;
+  padding: 0 1.5rem;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 66px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #f5f1e8;
+  text-decoration: none;
+}
+
+.nav-brand span {
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: normal;
+  color: #b59e7a;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  display: inline-block;
+  color: #cfc8bc;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #e9d39f;
+  text-decoration: underline;
+  transform: scale(1.04);
+}
+
+/* HERO */
+.hero-decadentismo {
+  max-width: 1200px;
+  margin: 0 auto;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(168, 70, 70, 0.22), transparent 45%),
+    linear-gradient(135deg, #1f1d1a 0%, #161513 75%);
+  border: 1px solid #36332e;
+  border-radius: 16px;
+  padding: 3.5rem 3rem;
+}
+
+.hero-box {
+  max-width: 760px;
+}
+
+.hero-decadentismo h1 {
+  font-size: clamp(2.3rem, 4.5vw, 3.4rem);
+  margin: 0.4rem 0 1rem 0;
+  line-height: 1.12;
+}
+
+.sottotitolo-hero {
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: #cfc8bc;
+  margin-bottom: 1.75rem;
+}
+
+.hero-azioni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn-principale {
+  display: inline-block;
+  background-color: #ada392;
+  color: #161513;
+  font-weight: bold;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.8rem 1.75rem;
+  border-radius: 50rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-principale:hover {
+  background-color: #d3bc96;
+  color: #161513;
+  transform: translateY(-2px);
+}
+
+.btn-secondario {
+  display: inline-block;
+  border: 1px solid #4a463f;
+  color: #ebe6dc;
+  font-size: 0.88rem;
+  text-decoration: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 50rem;
+  background-color: transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-secondario:hover {
+  border-color: #b59e7a;
+  color: #b59e7a;
+}
+
+/* SEZIONI */
+.sezione-storia {
+  max-width: 1200px;
+  margin: 4rem auto 0 auto;
+  padding-top: 3rem;
+  border-top: 1px solid #2e2b27;
+}
+
+.intestazione-sezione {
+  max-width: 760px;
+  margin-bottom: 2rem;
+}
+
+.etichetta-anno {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #b59e7a;
+  margin-bottom: 0.45rem;
+}
+
+.intestazione-sezione h2,
+.colonna-testo h2 {
+  font-size: 2.2rem;
+  margin: 0 0 0.75rem 0;
+}
+
+.intestazione-sezione p,
+.testo-sezione {
+  margin: 0;
+  font-size: 1.02rem;
+  color: #b5aea2;
+  line-height: 1.68;
+}
+
+.griglia-due-colonne {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.colonna-testo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.colonna-punti {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.nota-storica {
+  padding: 1rem 1.25rem;
+  background-color: #1b1917;
+  border-left: 3px solid #b59e7a;
+  font-size: 0.93rem;
+  line-height: 1.6;
+  color: #cfc8bc;
+}
+
+.griglia-tre {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.griglia-quattro {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+}
+
+.box-evento {
+  background-color: #1f1d1a;
+  border: 1px solid #36332e;
+  border-top: 3px solid #b59e7a;
+  padding: 1.5rem;
+}
+
+.box-evento h3 {
+  margin: 0 0 0.65rem 0;
+  font-size: 1.25rem;
+}
+
+.box-evento p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cfc8bc;
+}
+
+.card-tema {
+  background-color: #1f1d1a;
+  border: 1px solid #36332e;
+  padding: 1.45rem;
+}
+
+.card-tema h3 {
+  margin: 0 0 0.6rem 0;
+  font-size: 1.25rem;
+}
+
+.card-tema p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: #cfc8bc;
+}
+
+.card-oro {
+  border-left: 3px solid #b59e7a;
+}
+
+.card-bordeaux {
+  border-left: 3px solid #a84646;
+}
+
+.tooltip-link {
+  text-decoration: underline dotted;
+  cursor: help;
+  color: #f5f1e8;
+}
+
+/* AUTORI & CORRENTI */
+.griglia-autori,
+.griglia-correnti {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.box-evidenza,
+.card-corrente {
+  background-color: #1f1d1a;
+  border: 1px solid #36332e;
+  padding: 1.6rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.bordo-oro {
+  border-left: 3px solid #b59e7a;
+}
+
+.bordo-bordeaux {
+  border-left: 3px solid #a84646;
+}
+
+.colonna-piena {
+  grid-column: 1 / -1;
+}
+
+.tag-autore {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #b59e7a;
+  margin-bottom: 0.45rem;
+}
+
+.box-evidenza h3,
+.card-corrente h3 {
+  font-size: 1.35rem;
+  margin: 0 0 0.6rem 0;
+}
+
+.box-evidenza p,
+.card-corrente p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cfc8bc;
+}
+
+.btn-apri-modal {
+  background-color: transparent;
+  color: #f5f1e8;
+  border: 1px solid #b59e7a;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 0.88rem;
+  cursor: pointer;
+  margin-top: auto;
+  padding-top: 0.55rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-apri-modal:hover {
+  background-color: #b59e7a;
+  color: #161513;
+  font-weight: bold;
+}
+
+.modal-decadente .modal-content {
+  background-color: #1b1917;
+  color: #ebe6dc;
+  border: 1px solid #4a463f;
+  border-radius: 10px;
+}
+
+.modal-decadente .modal-header {
+  border-bottom: 1px solid #2e2b27;
+  padding: 1.25rem 1.5rem;
+}
+
+.modal-decadente .modal-title {
+  margin: 0.15rem 0 0 0;
+  font-size: 1.5rem;
+}
+
+.modal-decadente .modal-body {
+  padding: 1.4rem 1.5rem;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #cfc8bc;
+}
+
+.sottotitolo-modal {
+  font-size: 1.1rem;
+  color: #b59e7a;
+  margin: 1.2rem 0 0.45rem 0;
+}
+
+.lista-modal {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.lista-modal li {
+  margin-bottom: 0.45rem;
+}
+
+.modal-decadente .modal-footer {
+  border-top: 1px solid #2e2b27;
+  padding: 0.9rem 1.5rem;
+}
+
+.footer-storico {
+  max-width: 1200px;
+  margin: 4rem auto 0 auto;
+  padding: 2.5rem 0 1rem 0;
+  border-top: 1px solid #2e2b27;
+  font-size: 0.9rem;
+  color: #b5aea2;
+}
+
+.footer-griglia {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1.2fr;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #262320;
+}
+
+.footer-testo {
+  margin: 0;
+  line-height: 1.6;
+  color: #b5aea2;
+  font-size: 0.9rem;
+}
+
+.footer-titolo {
+  font-size: 1.05rem;
+  color: #f5f1e8;
+  margin: 0 0 0.85rem 0;
+}
+
+.footer-link-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.footer-link-lista a {
+  color: #cfc8bc;
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: color 0.2s ease;
+}
+
+.footer-link-lista a:hover {
+  color: #46391d;
+  text-decoration: underline;
+}
+
+.footer-bottoni-modal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.footer-chip {
+  background-color: #8f8678;
+  color: #cfc8bc;
+  border: 1px solid #3c3832;
+  border-radius: 50rem;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.footer-chip:hover {
+  border-color: #b59e7a;
+  color: #161513;
+  background-color: #b59e7a;
+  font-weight: bold;
+}
+
+.footer-base {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-top: 1.25rem;
+  font-size: 0.85rem;
+}
+
+.footer-base a {
+  color: #b59e7a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-base a:hover {
+  text-decoration: underline;
+  color: #deab35;
+}
+@media (max-width: 900px) {
+  .griglia-due-colonne,
+  .griglia-tre,
+  .griglia-quattro,
+  .griglia-autori,
+  .griglia-correnti,
+  .footer-griglia {
+    grid-template-columns: 1fr;
+  }
+
+  .colonna-piena {
+    grid-column: auto;
+  }
+
+  .nav-container {
+    height: auto;
+    flex-direction: column;
+    padding: 0.8rem 0;
+    gap: 0.7rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-decadentismo {
+    padding: 2.25rem 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 1rem 0.75rem;
+  }
+
+  .navbar-storica {
+    margin: -1rem -0.75rem 1.5rem -0.75rem;
+  }
+
+  .intestazione-sezione h2,
+  .colonna-testo h2 {
+    font-size: 1.8rem;
+  }
+}
+  .modal-decadente .modal-body > img {
+            width: 100% !important;
+            height: 280px;
+            max-height: none !important;
+            object-fit: contain !important;
+            object-position: center;
+            background: rgba(27, 20, 31, 0.35);
+        }
